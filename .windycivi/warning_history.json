@@ -1,0 +1,14 @@
+{
+  "2026-12-07": {
+    "warning_count": 876,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "16:52:11 WARNING openstates: Duplicate entry in 'versions' - URL: https://www.legis.iowa.gov/docs/publications/LGR/91/attachments/SJR2010.html",
+      "16:52:26 WARNING openstates: Duplicate entry in 'versions' - URL: https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF22.html",
+      "16:52:26 WARNING openstates: Duplicate entry in 'versions' - URL: https://www.legis.iowa.gov/docs/publications/LGE/91/SF22.pdf"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
+  }
+}
